@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  
+  <path d="M10,30 Q25,15 40,30 Q55,45 70,30 Q85,15 100,30 Q115,45 130,30" 
+        stroke="rgb(185,193,187)" stroke-width="0.6" fill="none" opacity="0.08"/>
+  
+  <path d="M10,90 Q25,75 40,90 Q55,105 70,90 Q85,75 100,90 Q115,105 130,90" 
+        stroke="rgb(185,193,187)" stroke-width="0.6" fill="none" opacity="0.08"/>
+
+  <line x1="57" y1="60" x2="63" y2="60" stroke="rgb(185,193,187)" stroke-width="0.6" opacity="0.08"/>
+  <line x1="60" y1="57" x2="60" y2="63" stroke="rgb(185,193,187)" stroke-width="0.6" opacity="0.08"/>
+  <circle cx="60" cy="60" r="3" stroke="rgb(185,193,187)" stroke-width="0.6" fill="none" opacity="0.08"/>
+
+</svg>
